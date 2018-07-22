@@ -15,10 +15,11 @@ GET :: http://192.168.56.2:19180/ex01?msg=hello&name=kamron
 ```
 
 ## Resource URL
-* Storage Documentation :: [Link](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
+* Storage Documentation :: [View](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Presentation :: [ Slide ]()
 * DashBoard :: http://freeboard.igridproject.info
 * BigStream Console :: [Download](http://dev.ict.up.ac.th/bigstream_console)
 * Line Notify :: https://notify-bot.line.me/th/
 * Open Weather API :: https://openweathermap.org
 * TMD Radar :: http://weather.tmd.go.th
+* TMD Api :: http://data.tmd.go.th/api/index1.php
