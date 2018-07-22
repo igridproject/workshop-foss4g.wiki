@@ -1,1 +1,24 @@
-Welcome to the workshop-foss4g wiki!
+BigStream Workshop @foss4g wiki!
+
+## BigStream API Configuration
+ค่า Default ในกรณีติดตั้ง BigStream ใน VM ตัวอย่าง
+```
+Control API :: http://192.168.56.2:19980/v1.2
+Storage API :: http://192.168.56.2:19080/v1.2
+```
+## HTTP Push Channel
+* URL Pattern :: http://192.168.56.2:19180/appKey?key1=val1&key2=val2
+* Example
+  * Send msg=hello,name=kamron to appKey `ex01` 
+```
+GET :: http://192.168.56.2:19180/ex01?msg=hello&name=kamron
+```
+
+## Resource URL
+* Storage Documentation :: [Link](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
+* Presentation :: [ Slide ]()
+* DashBoard :: http://freeboard.igridproject.info
+* BigStream Console :: [Download](http://dev.ict.up.ac.th/bigstream_console)
+* Line Notify :: https://notify-bot.line.me/th/
+* Open Weather API :: https://openweathermap.org
+* TMD Radar :: http://weather.tmd.go.th
