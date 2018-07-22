@@ -1,6 +1,6 @@
 BigStream Workshop @foss4g wiki!
 
-## BigStream
+## BigStream Project
 * [Project on GitHub](https://github.com/igridproject/node-bigstream)
 * [Installation Guide](https://github.com/igridproject/node-bigstream/wiki/Installation-Guide)
 * [BigStream On Docker](https://github.com/igridproject/bigstream-docker)
