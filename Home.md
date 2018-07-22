@@ -19,8 +19,9 @@ GET :: http://192.168.56.2:19180/ex01?msg=hello&name=kamron
 ```
 ## Workshop Tool
 * BigStream Console :: [Download](http://www.igridproject.info/owncloud/index.php/s/IhFsygq1Xls7Up6)
+* VirtualBox :: https://www.virtualbox.org/wiki/Downloads
 * PostMan :: https://www.getpostman.com/apps
-* Putty :: https://www.putty.org/
+* Putty :: https://www.putty.org
 ## Resource URL
 * Storage Documentation :: [View](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
 * Presentation :: [Slide]()
