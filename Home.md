@@ -24,7 +24,7 @@ GET :: http://192.168.56.2:19180/ex01?msg=hello&name=kamron
 * Putty :: https://www.putty.org
 ## Resource URL
 * Storage Documentation :: [View](https://docs.google.com/document/d/1yMsHnJAIxFWTyjCRJtWfJtHs-blxiNF6nvCUEKU4mJ8/edit?usp=sharing)
-* Presentation :: [Slide]()
+* Presentation :: [Slide](https://drive.google.com/file/d/1Oni4Lt06G9vraN99uwnW1FysqAE7tlw5/view?usp=sharing)
 * DashBoard :: http://freeboard.igridproject.info
 * Line Notify :: https://notify-bot.line.me/th/
 * Open Weather API :: https://openweathermap.org
